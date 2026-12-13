@@ -1,0 +1,295 @@
+{
+  "city": "UrbanFlow Demo City",
+  "lastUpdated": "2026-12-13T06:41:38.352Z",
+  "kpis": {
+    "openComplaints": 28,
+    "trafficFlow": 54,
+    "wasteCollected": 85,
+    "infrastructureUptime": 98.6
+  },
+  "traffic": [
+    {
+      "time": "06:00",
+      "volume": 30,
+      "congestion": 25
+    },
+    {
+      "time": "07:00",
+      "volume": 39,
+      "congestion": 28
+    },
+    {
+      "time": "08:00",
+      "volume": 75,
+      "congestion": 65
+    },
+    {
+      "time": "09:00",
+      "volume": 95,
+      "congestion": 75
+    },
+    {
+      "time": "10:00",
+      "volume": 79,
+      "congestion": 50
+    },
+    {
+      "time": "11:00",
+      "volume": 64,
+      "congestion": 40
+    },
+    {
+      "time": "12:00",
+      "volume": 66,
+      "congestion": 43
+    },
+    {
+      "time": "13:00",
+      "volume": 75,
+      "congestion": 46
+    },
+    {
+      "time": "14:00",
+      "volume": 58,
+      "congestion": 35
+    },
+    {
+      "time": "15:00",
+      "volume": 54,
+      "congestion": 34
+    },
+    {
+      "time": "16:00",
+      "volume": 66,
+      "congestion": 41
+    },
+    {
+      "time": "17:00",
+      "volume": 91,
+      "congestion": 69
+    }
+  ],
+  "complaints": [
+    {
+      "id": "UF-2401",
+      "category": "Road & Pothole",
+      "area": "Central District",
+      "description": "Pothole reported near Central Market crossing.",
+      "priority": "High",
+      "status": "In Progress",
+      "reportedAt": "2026-12-13T08:12:00+05:30",
+      "lat": 21.5,
+      "lng": 34.2,
+      "assignedTo": "Road Maintenance Team"
+    },
+    {
+      "id": "UF-2402",
+      "category": "Streetlight",
+      "area": "North Quarter",
+      "description": "Streetlight not working on Park Avenue.",
+      "priority": "Medium",
+      "status": "In Progress",
+      "reportedAt": "2026-12-13T07:48:00+05:30",
+      "lat": 33.8,
+      "lng": 22.5,
+      "assignedTo": "Electrical Services"
+    },
+    {
+      "id": "UF-2403",
+      "category": "Waste Collection",
+      "area": "Riverside Ward",
+      "description": "Missed collection at residential pickup point.",
+      "priority": "High",
+      "status": "Pending",
+      "reportedAt": "2026-12-13T07:22:00+05:30",
+      "lat": 68.2,
+      "lng": 62.6,
+      "assignedTo": "Sanitation Department"
+    },
+    {
+      "id": "UF-2404",
+      "category": "Water Supply",
+      "area": "East Industrial Zone",
+      "description": "Low water pressure reported by residents.",
+      "priority": "Medium",
+      "status": "In Progress",
+      "reportedAt": "2026-12-13T06:50:00+05:30",
+      "lat": 76.2,
+      "lng": 28.4,
+      "assignedTo": "Water Utilities"
+    },
+    {
+      "id": "UF-2405",
+      "category": "Road & Pothole",
+      "area": "South Gardens",
+      "description": "Damaged footpath requires inspection.",
+      "priority": "Low",
+      "status": "Resolved",
+      "reportedAt": "2026-12-12T18:30:00+05:30",
+      "lat": 42.5,
+      "lng": 77.5,
+      "assignedTo": "Road Maintenance Team"
+    },
+    {
+      "id": "UF-2406",
+      "category": "Drainage",
+      "area": "Old Town",
+      "description": "Drain inspection requested after rainfall.",
+      "priority": "Medium",
+      "status": "Pending",
+      "reportedAt": "2026-12-12T17:12:00+05:30",
+      "lat": 14.4,
+      "lng": 55,
+      "assignedTo": "Public Works"
+    }
+  ],
+  "assets": [
+    {
+      "id": "RD-101",
+      "name": "Central Avenue",
+      "type": "Road Segment",
+      "area": "Central District",
+      "condition": "Needs Attention",
+      "lastInspection": "2026-12-10",
+      "progress": 64
+    },
+    {
+      "id": "SL-208",
+      "name": "Park Avenue Lighting",
+      "type": "Streetlight Network",
+      "area": "North Quarter",
+      "condition": "Operational",
+      "lastInspection": "2026-12-12",
+      "progress": 96
+    },
+    {
+      "id": "WT-044",
+      "name": "Riverside Water Pump",
+      "type": "Water Facility",
+      "area": "Riverside Ward",
+      "condition": "Operational",
+      "lastInspection": "2026-12-11",
+      "progress": 91
+    },
+    {
+      "id": "DR-017",
+      "name": "Old Town Drainage",
+      "type": "Drainage Network",
+      "area": "Old Town",
+      "condition": "Inspection Due",
+      "lastInspection": "2026-11-29",
+      "progress": 58
+    },
+    {
+      "id": "SG-302",
+      "name": "South Gardens Roadworks",
+      "type": "Road Project",
+      "area": "South Gardens",
+      "condition": "In Progress",
+      "lastInspection": "2026-12-13",
+      "progress": 72
+    }
+  ],
+  "waste": {
+    "routes": [
+      {
+        "id": "WR-01",
+        "vehicle": "Compactor 04",
+        "area": "Central District",
+        "stops": 18,
+        "completed": 14,
+        "status": "On Route",
+        "driver": "Fleet Team A"
+      },
+      {
+        "id": "WR-02",
+        "vehicle": "Compactor 07",
+        "area": "North Quarter",
+        "stops": 22,
+        "completed": 22,
+        "status": "Completed",
+        "driver": "Fleet Team B"
+      },
+      {
+        "id": "WR-03",
+        "vehicle": "Mini Tipper 02",
+        "area": "Riverside Ward",
+        "stops": 16,
+        "completed": 9,
+        "status": "On Route",
+        "driver": "Fleet Team C"
+      },
+      {
+        "id": "WR-04",
+        "vehicle": "Compactor 11",
+        "area": "South Gardens",
+        "stops": 20,
+        "completed": 11,
+        "status": "Delayed",
+        "driver": "Fleet Team D"
+      }
+    ],
+    "dailyTarget": 120,
+    "collectedToday": 101
+  },
+  "utilities": [
+    {
+      "name": "Water Supply",
+      "status": "Stable",
+      "uptime": 99.2,
+      "load": 68,
+      "icon": "droplet"
+    },
+    {
+      "name": "Street Lighting",
+      "status": "Stable",
+      "uptime": 98.8,
+      "load": 74,
+      "icon": "light"
+    },
+    {
+      "name": "Public Wi-Fi",
+      "status": "Degraded",
+      "uptime": 94.1,
+      "load": 83,
+      "icon": "wifi"
+    },
+    {
+      "name": "Drainage Network",
+      "status": "Stable",
+      "uptime": 99.5,
+      "load": 42,
+      "icon": "waves"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-1797144098352",
+      "level": "info",
+      "title": "City telemetry refreshed",
+      "detail": "Traffic, waste and infrastructure demo signals updated.",
+      "time": "Just now"
+    },
+    {
+      "id": "AL-901",
+      "level": "warning",
+      "title": "Heavy congestion detected",
+      "detail": "Central Avenue · Traffic index 78",
+      "time": "8 min ago"
+    },
+    {
+      "id": "AL-902",
+      "level": "critical",
+      "title": "Waste route delayed",
+      "detail": "South Gardens · Compactor 11",
+      "time": "21 min ago"
+    },
+    {
+      "id": "AL-903",
+      "level": "info",
+      "title": "Streetlight inspection completed",
+      "detail": "North Quarter · 18 units checked",
+      "time": "46 min ago"
+    }
+  ]
+}

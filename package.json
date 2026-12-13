@@ -1,0 +1,8 @@
+{
+  "name": "urbanflow-smart-city-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart City Operations Platform demo using Node.js, Python, Java and HTML/CSS/JS",
+  "scripts": {"start": "node server.js", "check": "node --check server.js"},
+  "engines": {"node": ">=18"}
+}

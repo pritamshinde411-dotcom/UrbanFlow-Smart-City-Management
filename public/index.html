@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#081321" />
+  <title>UrbanFlow | Smart City Operations</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span><span></span></div>
+        <div><div class="brand-name">urban<span>flow</span></div><div class="brand-caption">CITY OPERATIONS PLATFORM</div></div>
+      </div>
+      <div class="workspace-switch"><div class="workspace-icon">UF</div><div class="workspace-copy"><small>WORKSPACE</small><strong>UrbanFlow Demo City</strong></div><span class="chevron">⌄</span></div>
+      <div class="nav-label">COMMAND CENTER</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span><span>Overview</span><kbd>⌘ 1</kbd></button>
+        <button class="nav-item" data-page="traffic"><span class="nav-icon">⌁</span><span>Traffic & Mobility</span><i class="nav-dot"></i></button>
+        <button class="nav-item" data-page="complaints"><span class="nav-icon">◉</span><span>Citizen Requests</span><b class="nav-count" id="complaintNavCount">6</b></button>
+        <button class="nav-item" data-page="infrastructure"><span class="nav-icon">▦</span><span>Infrastructure</span></button>
+        <button class="nav-item" data-page="waste"><span class="nav-icon">♻</span><span>Waste & Fleet</span></button>
+        <button class="nav-item" data-page="utilities"><span class="nav-icon">⌁</span><span>City Utilities</span></button>
+        <button class="nav-item" data-page="map"><span class="nav-icon">⌖</span><span>GIS Command Map</span><span class="live-mini">LIVE</span></button>
+      </nav>
+      <div class="nav-label nav-label-spaced">INTELLIGENCE</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-page="analytics"><span class="nav-icon">◴</span><span>AI City Insights</span><span class="sparkle">✦</span></button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▤</span><span>Reports & Audit</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="system-card"><div class="system-top"><span class="status-pulse"></span><strong>All systems operational</strong></div><div class="system-sub">3 services connected <span>·</span> demo mode</div><div class="system-bar"><i></i></div></div>
+        <button class="profile-button" id="profileButton"><div class="avatar">PS</div><div class="profile-copy"><strong>Pritam Shinde</strong><small>City Operations Admin</small></div><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button><div class="breadcrumb">UrbanFlow <span>/</span> <strong id="breadcrumbPage">Overview</strong></div></div>
+        <div class="topbar-actions"><div class="command-search"><span>⌕</span><input id="globalSearch" placeholder="Search city operations..." aria-label="Search city operations"/><kbd>⌘ K</kbd></div><button class="icon-button" id="refreshButton" title="Refresh dashboard">↻</button><button class="icon-button notification-button" id="alertsButton" title="View alerts">♧<i></i></button><div class="top-avatar">PS</div></div>
+      </header>
+
+      <section class="page-wrap">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> SUNDAY, DECEMBER 13, 2026 <span class="eyebrow-live">● CITY NETWORK LIVE</span></div><h1 id="greeting">Good morning, <em>Pritam</em><span class="wave">✦</span></h1><p class="welcome-sub" id="pageSubtitle">Here's your city pulse today. All departments, one connected view.</p></div>
+          <div class="welcome-actions"><div class="last-sync"><span class="sync-dot"></span><span>Last synced <strong id="lastSync">just now</strong></span></div><button class="btn btn-ghost" id="exportButton">⇩ <span>Export report</span></button><button class="btn btn-primary" id="simulateButton"><span>✦</span> Simulate telemetry</button></div>
+        </div>
+        <div id="toast" class="toast" role="status"></div>
+        <div id="pageContent"></div>
+        <footer class="page-footer"><span>© 2026 UrbanFlow Operations</span><span><i class="footer-dot"></i> Demo environment <span class="footer-sep">·</span> Data is simulated</span><span>Built for smarter cities <b>✦</b></span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>
